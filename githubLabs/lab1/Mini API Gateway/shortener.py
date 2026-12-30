@@ -40,7 +40,7 @@ This class has main responsibilties:
 class Shortener:
     def __init__(self, cache_size=100):
         #Stores the short code and original URLs
-        self.links() = {} #code -> url (our "database")
+        self.links = {} #code -> url (our "database")
         self.codes = {} # url -> code, avoids duplicated
         self.clicks = {} # Track how many times a URL has been accessed
         self.cache = LRUCache(cache_size) # It stores recently access URLS
@@ -75,7 +75,7 @@ class Shortener:
         url = self.cache.get(code)
         
         if url is None:
-            url = self.link.get(code)
+            url = self.links.get(code)
             
             if url is None:
                 return None

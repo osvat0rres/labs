@@ -72,7 +72,7 @@ class GatawayTest(unittest.TestCase):
     
     # Test base62 function
     def test_bases62(self):
-        self.assertEqual((base62(0), base62(61), base62(62)), ("0","z","10"))
+        self.assertEqual((base62(0), base62(61), base62(62)), ("0","Z","10"))
 
 if __name__ == "__main__":
     unittest.main()   
